@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f1f5f9; color: #243247; font-family: Arial, sans-serif; line-height: 1.6; }
+h1 { font-size: 30px; line-height: 1.25; margin-top: 0; color: #17355b; }
+h2 { font-size: 21px; margin-top: 28px; color: #17355b; }
+button { background: #245aa1; color: white; padding: 11px 18px; border: 0; border-radius: 5px; font: inherit; cursor: pointer; }
+button:hover { background: #184579; }
+button:disabled { background: #63758c; cursor: not-allowed; }
+a { color: #194e92; overflow-wrap: anywhere; }
+input, textarea { font: inherit; }
+:focus-visible { outline: 3px solid #b66b08; outline-offset: 3px; }

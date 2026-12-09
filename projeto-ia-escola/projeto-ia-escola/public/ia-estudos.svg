@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" role="img" aria-labelledby="titulo">
+<title id="titulo">Computador e livro: IA nos estudos</title>
+<rect width="800" height="260" fill="#e8f0fa"/>
+<rect x="130" y="38" width="300" height="176" rx="10" fill="#17355b"/>
+<rect x="145" y="53" width="270" height="144" rx="3" fill="#fff"/>
+<text x="280" y="145" text-anchor="middle" font-family="Arial,sans-serif" font-size="68" font-weight="bold" fill="#245aa1">IA</text>
+<path d="M105 214H455L435 230H125Z" fill="#526379"/>
+<path d="M510 78Q560 60 610 86Q660 60 710 78V211Q660 194 610 220Q560 194 510 211Z" fill="#fff" stroke="#245aa1" stroke-width="5"/>
+<path d="M610 86V218M530 110L588 117M530 137L588 144M530 164L588 171M632 117L690 110M632 144L690 137M632 171L690 164" fill="none" stroke="#829ab8" stroke-width="5"/>
+</svg>

@@ -1,0 +1,8 @@
+.etiqueta { font-size: 12px; letter-spacing: 2px; color: #245aa1; font-weight: bold; }
+.figura { margin: 25px 0; }
+.figura img { width: 100%; max-height: 250px; background: #e8f0fa; border-radius: 6px; }
+.figura figcaption { font-size: 12px; }
+.fonte { background: #f1f5f9; padding: 16px; margin-bottom: 24px; border-left: 4px solid #245aa1; }
+.fonte h2 { margin-top: 0; }
+.fonte p { font-size: 13px; margin-bottom: 0; }
+.secao { overflow-wrap: anywhere; }
